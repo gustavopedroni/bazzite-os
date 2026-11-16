@@ -1,7 +1,7 @@
 # Nerd Fonts (terra). Substitui os ZIPs que ficavam em ~/.local/share/fonts.
+# Symbols Nerd Font ja vem na base (pacote nerd-fonts); o nerdfontssymbolsonly do Terra conflita com ele.
 # MesloLGS e a fonte do perfil do Konsole e do powerlevel10k.
 meslo-nerd-fonts
 jetbrainsmono-nerd-fonts
 firacode-nerd-fonts
 hack-nerd-fonts
-nerdfontssymbolsonly-nerd-fonts
