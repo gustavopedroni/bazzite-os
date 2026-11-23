@@ -15,6 +15,9 @@ wavemon
 wget2-wget
 ca-certificates
 hardinfo2
+# Benchmarks de CPU/memoria e de rede que o hardinfo2 chama; sem eles ficam vazios.
+sysbench
+iperf3
 
 # uv: gerenciador de pacotes Python da Astral. Vem do repo do Fedora em vez do
 # curl|sh, e traz /usr/bin/uvx + completions do zsh. O nvibrant.service depende
