@@ -148,7 +148,7 @@ jobs:
         # Zeglius/titanoboa@revamp-pr, mas aquela branch parou em 2026-03 e o revamp
         # ja foi mergeado aqui ("feat!: Only use container images as the only source
         # of truth", #138, 2026-05).
-        uses: ublue-os/titanoboa@5c457c3d0518bd17e754be0fd98a60d29d26abb4 # main
+        uses: ublue-os/titanoboa@cb43b4bd9a015fa70dd12a92668fb8d928128416 # main
         with:
           image-ref: localhost/payload:latest
 
