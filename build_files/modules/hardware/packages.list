@@ -1,8 +1,11 @@
 # Controle de hardware. Os dois rodam daemon como root (units abaixo).
 
-# coolercontrol: curvas das fans (gabinete via nct6798 e a da GPU). Puxa o
-# coolercontrold.
-coolercontrol
+# coolercontrol: curvas das fans (gabinete via nct6798 e a da GPU). App + daemon.
+# shortcut: fixado no 5.1.2 do copr oficial: o Bazzite trava qt6-* (versionlock)
+# no 6.11 e o 5.2.0 (Terra e copr) pede Qt 6.12; o Terra ja apagou o 5.1.2 x86_64.
+# Voltar para `coolercontrol` sem versao quando a base subir o Qt para 6.12.
+coolercontrol-5.1.2
+coolercontrold-5.1.2
 
 # lact: perfis da GPU (undervolt, offsets de clock/memoria). Em RPM e nao em
 # flatpak: o daemon roda como root, e o flatpak precisava de uma unit apontando
